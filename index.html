@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Directorio de Agencias de Marketing · España</title>
+  <meta name="description" content="Directorio simple de agencias de marketing. Fichas con información de contacto." />
+  <style>
+    :root{
+      --bg:#f6f7fb;
+      --card:#ffffff;
+      --text:#111827;
+      --muted:#6b7280;
+      --border:#e5e7eb;
+      --accent:#4c1d95;
+      --accent-2:#eef2ff;
+      --shadow: 0 10px 30px rgba(17,24,39,.08);
+      --radius: 16px;
+      --max: 980px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial,sans-serif;
+      background: radial-gradient(1200px 600px at 50% 0%, #ffffff 0%, var(--bg) 60%);
+      color:var(--text);
+      line-height:1.55;
+    }
+    header{
+      padding:64px 16px 24px;
+      text-align:center;
+    }
+    h1{
+      margin:0 0 8px;
+      font-size:clamp(28px,4vw,44px);
+      letter-spacing:-.02em;
+    }
+    .sub{
+      margin:0;
+      color:var(--muted);
+      font-size:clamp(14px,1.6vw,18px);
+    }
+    main{padding:28px 16px 64px}
+    .wrap{max-width:var(--max); margin:0 auto}
+    .card{
+      background:var(--card);
+      border:1px solid var(--border);
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      padding:22px;
+      display:grid;
+      gap:18px;
+    }
+    .top{
+      display:flex;
+      align-items:flex-start;
+      gap:14px;
+    }
+    .logo{
+      width:52px;height:52px;
+      border-radius:14px;
+      background:var(--accent-2);
+      display:grid;
+      place-items:center;
+      color:var(--accent);
+      flex:0 0 auto;
+      border:1px solid #e0e7ff;
+    }
+    .title{
+      display:flex;
+      flex-direction:column;
+      gap:2px;
+      min-width:0;
+    }
+    .title h2{
+      margin:0;
+      font-size:clamp(18px,2.2vw,22px);
+      line-height:1.2;
+    }
+    .meta{
+      color:var(--muted);
+      font-size:14px;
+      display:flex;
+      flex-wrap:wrap;
+      gap:8px;
+    }
+    .pill{
+      display:inline-flex;
+      align-items:center;
+      gap:6px;
+      padding:4px 10px;
+      border-radius:999px;
+      background:#f3f4f6;
+      border:1px solid var(--border);
+      color:#374151;
+      font-size:12px;
+      white-space:nowrap;
+    }
+    .grid{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap:12px;
+      border-top:1px dashed var(--border);
+      padding-top:16px;
+    }
+    .row{
+      display:grid;
+      grid-template-columns: 120px 1fr;
+      gap:10px;
+    }
+    .k{color:var(--muted); font-size:13px}
+    .v{font-weight:600}
+    .v a{color:var(--accent); text-decoration:none}
+    .v a:hover{text-decoration:underline}
+    .btns{
+      display:flex;
+      flex-wrap:wrap;
+      gap:12px;
+      margin-top:6px;
+    }
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:10px;
+      padding:10px 16px;
+      border-radius:12px;
+      font-weight:700;
+      font-size:14px;
+      text-decoration:none;
+      border:1px solid var(--border);
+      background:#fff;
+      color:var(--text);
+      transition:.15s ease;
+    }
+    .btn.primary{
+      border-color:transparent;
+      background:var(--accent);
+      color:#fff;
+    }
+    .btn:hover{transform:translateY(-1px)}
+    footer{
+      padding:24px 16px 40px;
+      text-align:center;
+      color:var(--muted);
+      font-size:13px;
+    }
+
+    @media (min-width: 720px){
+      .card{padding:26px}
+      .grid{
+        grid-template-columns: 1fr 1fr;
+        gap:14px 22px;
+      }
+      .row{grid-template-columns: 140px 1fr}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Directorio de Agencias de Marketing · España</h1>
+    <p class="sub">Información de contacto y datos básicos.</p>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <article class="card" itemscope itemtype="https://schema.org/Organization">
+        <div class="top">
+          <div class="logo" aria-hidden="true">
+            <!-- icono simple -->
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+              <path d="M4 19V5m0 14h16M7 16V8m4 8v-5m4 5V6m4 13V4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+
+          <div class="title">
+            <h2 itemprop="name">Evenstar Digital</h2>
+            <div class="meta">
+              <span class="pill">Agencia de marketing digital</span>
+              <span class="pill">Enfoque humano</span>
+              <span class="pill">España</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid">
+          <div class="row">
+            <div class="k">Titular</div>
+            <div class="v" itemprop="founder">Ingrid Posada Londoño</div>
+          </div>
+
+          <div class="row">
+            <div class="k">NIF</div>
+            <div class="v">43549084X</div>
+          </div>
+
+          <div class="row">
+            <div class="k">Dirección</div>
+            <div class="v" itemprop="address">Calle Batalla de Lepanto 6 1A, 05400 Arenas de San Pedro, Ávila</div>
+          </div>
+
+          <div class="row">
+            <div class="k">Teléfono</div>
+            <div class="v"><a href="tel:+34647761847" itemprop="telephone">+34 647 761 847</a></div>
+          </div>
+
+          <div class="row">
+            <div class="k">Email</div>
+            <div class="v"><a href="mailto:ingridposada@hotmail.com" itemprop="email">ingridposada@hotmail.com</a></div>
+          </div>
+
+          <div class="row">
+            <div class="k">Web</div>
+            <div class="v">
+              <a href="https://evenstardigital.es/" target="_blank" rel="noopener" itemprop="url">
+                evenstardigital.es
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="btns">
+          <a class="btn primary" href="https://evenstardigital.es/" target="_blank" rel="noopener">
+            Visitar web
+          </a>
+
+          <!-- OPCIONAL: enlace a Google Maps.
+               Si no quieres buscar el enlace exacto, déjalo así o bórralo. -->
+          <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Calle%20Batalla%20de%20Lepanto%206%201A%2005400%20Arenas%20de%20San%20Pedro%20%C3%81vila" target="_blank" rel="noopener">
+            Ver en mapa
+          </a>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    © <span id="y"></span> Directorio de Agencias · HTML+CSS puro
+  </footer>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
